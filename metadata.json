@@ -1,0 +1,5 @@
+{
+  "name": "IPv4 Virtual Tutor v3",
+  "description": "An interactive web application powered by Gemini to help students practice and master IPv4 networking problems. Features dynamic question generation, detailed feedback, and comprehensive topic reviews.",
+  "requestFramePermissions": []
+}
